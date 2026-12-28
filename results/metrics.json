@@ -1,0 +1,243 @@
+{
+  "dataset": "Vera Morales & Perafan Ledezma (2026), Hand Gesture Recognition Dataset: Static & Dynamic Landmarks, Zenodo, CC BY 4.0, doi:10.5281/zenodo.20032888",
+  "seed": 42,
+  "smoke_run": false,
+  "tasks": {
+    "static": {
+      "rows": 15029,
+      "classes": [
+        "Open",
+        "Close",
+        "Pointer",
+        "Ok",
+        "Nice"
+      ],
+      "class_counts": {
+        "Open": 3000,
+        "Close": 3026,
+        "Pointer": 2974,
+        "Ok": 2997,
+        "Nice": 3032
+      },
+      "raw_values_per_row": 42,
+      "engineered_features": 62,
+      "split_sizes": {
+        "random": {
+          "train": 10519,
+          "val": 2255,
+          "test": 2255
+        },
+        "ordered_block": {
+          "train": 10518,
+          "val": 2255,
+          "test": 2256
+        }
+      },
+      "random": {
+        "Logistic Regression": {
+          "val_accuracy": 0.9978,
+          "val_macro_f1": 0.9978,
+          "test_accuracy": 0.9987,
+          "test_macro_f1": 0.9987
+        },
+        "SVM (RBF)": {
+          "val_accuracy": 0.9991,
+          "val_macro_f1": 0.9991,
+          "test_accuracy": 1.0,
+          "test_macro_f1": 1.0
+        },
+        "Random Forest": {
+          "val_accuracy": 0.9978,
+          "val_macro_f1": 0.9978,
+          "test_accuracy": 0.9996,
+          "test_macro_f1": 0.9996
+        }
+      },
+      "ordered_block": {
+        "Logistic Regression": {
+          "val_accuracy": 0.9898,
+          "val_macro_f1": 0.9898,
+          "test_accuracy": 0.9925,
+          "test_macro_f1": 0.9925
+        },
+        "SVM (RBF)": {
+          "val_accuracy": 0.9401,
+          "val_macro_f1": 0.939,
+          "test_accuracy": 0.9956,
+          "test_macro_f1": 0.9956
+        },
+        "Random Forest": {
+          "val_accuracy": 0.9845,
+          "val_macro_f1": 0.9845,
+          "test_accuracy": 0.996,
+          "test_macro_f1": 0.996
+        }
+      },
+      "random_raw_only": {
+        "Logistic Regression": {
+          "val_accuracy": 0.9973,
+          "val_macro_f1": 0.9973,
+          "test_accuracy": 0.9978,
+          "test_macro_f1": 0.9978
+        },
+        "SVM (RBF)": {
+          "val_accuracy": 0.9991,
+          "val_macro_f1": 0.9991,
+          "test_accuracy": 1.0,
+          "test_macro_f1": 1.0
+        }
+      },
+      "best_model_by_random_val_macro_f1": "SVM (RBF)",
+      "best_random_test_per_class": {
+        "Open": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 450.0
+        },
+        "Close": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 454.0
+        },
+        "Pointer": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 446.0
+        },
+        "Ok": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 450.0
+        },
+        "Nice": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 455.0
+        }
+      }
+    },
+    "dynamic": {
+      "rows": 15000,
+      "classes": [
+        "Stop",
+        "Left",
+        "Right",
+        "Up",
+        "Down"
+      ],
+      "class_counts": {
+        "Stop": 2962,
+        "Left": 3001,
+        "Right": 3014,
+        "Up": 2961,
+        "Down": 3062
+      },
+      "raw_values_per_row": 32,
+      "engineered_features": 71,
+      "split_sizes": {
+        "random": {
+          "train": 10500,
+          "val": 2250,
+          "test": 2250
+        },
+        "ordered_block": {
+          "train": 10497,
+          "val": 2249,
+          "test": 2254
+        }
+      },
+      "random": {
+        "Logistic Regression": {
+          "val_accuracy": 0.9449,
+          "val_macro_f1": 0.9449,
+          "test_accuracy": 0.9453,
+          "test_macro_f1": 0.9454
+        },
+        "SVM (RBF)": {
+          "val_accuracy": 0.9542,
+          "val_macro_f1": 0.9545,
+          "test_accuracy": 0.9516,
+          "test_macro_f1": 0.952
+        },
+        "Random Forest": {
+          "val_accuracy": 0.9804,
+          "val_macro_f1": 0.9805,
+          "test_accuracy": 0.9822,
+          "test_macro_f1": 0.9823
+        }
+      },
+      "ordered_block": {
+        "Logistic Regression": {
+          "val_accuracy": 0.9747,
+          "val_macro_f1": 0.9747,
+          "test_accuracy": 0.9437,
+          "test_macro_f1": 0.9433
+        },
+        "SVM (RBF)": {
+          "val_accuracy": 0.9867,
+          "val_macro_f1": 0.9867,
+          "test_accuracy": 0.9348,
+          "test_macro_f1": 0.9349
+        },
+        "Random Forest": {
+          "val_accuracy": 0.9889,
+          "val_macro_f1": 0.9889,
+          "test_accuracy": 0.9587,
+          "test_macro_f1": 0.9587
+        }
+      },
+      "random_raw_only": {
+        "Logistic Regression": {
+          "val_accuracy": 0.924,
+          "val_macro_f1": 0.9239,
+          "test_accuracy": 0.9147,
+          "test_macro_f1": 0.9144
+        },
+        "SVM (RBF)": {
+          "val_accuracy": 0.9653,
+          "val_macro_f1": 0.9655,
+          "test_accuracy": 0.9578,
+          "test_macro_f1": 0.9581
+        }
+      },
+      "best_model_by_random_val_macro_f1": "Random Forest",
+      "best_random_test_per_class": {
+        "Stop": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 444.0
+        },
+        "Left": {
+          "precision": 0.9757,
+          "recall": 0.98,
+          "f1-score": 0.9778,
+          "support": 450.0
+        },
+        "Right": {
+          "precision": 0.9866,
+          "recall": 0.9779,
+          "f1-score": 0.9822,
+          "support": 452.0
+        },
+        "Up": {
+          "precision": 0.9907,
+          "recall": 0.964,
+          "f1-score": 0.9772,
+          "support": 444.0
+        },
+        "Down": {
+          "precision": 0.9599,
+          "recall": 0.9891,
+          "f1-score": 0.9743,
+          "support": 460.0
+        }
+      }
+    }
+  }
+}
